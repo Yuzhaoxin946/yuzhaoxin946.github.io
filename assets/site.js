@@ -183,3 +183,12 @@ wechatDialog.addEventListener('click', event => {
   if (event.clientX < bounds.left || event.clientX > bounds.right ||
       event.clientY < bounds.top || event.clientY > bounds.bottom) wechatDialog.close();
 });
+
+const updatesSection = document.getElementById('updates');
+const newsToggle = document.getElementById('news-toggle');
+if (updatesSection && newsToggle) {
+  newsToggle.addEventListener('click', () => {
+    const expanded = updatesSection.classList.toggle('show-rejects');
+    newsToggle.setAttribute('aria-expanded', String(expanded));
+  });
+}

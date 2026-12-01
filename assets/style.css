@@ -326,6 +326,7 @@ body .nameplate h1{letter-spacing:-.032em}
 .news-toggle[aria-expanded="false"] .toggle-close,
 .news-toggle[aria-expanded="true"] .toggle-open{display:none!important}
 #updates:not(.show-rejects) .news-reject{display:none}
+#updates:not(.show-rejects) .log-list li:nth-child(1 of :not(.news-reject)){border:0}
 #updates .news-reject{color:#777}
 #updates .news-reject strong{color:#666}
 #updates .news-note{

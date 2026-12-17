@@ -14,7 +14,7 @@ addPublication({
     "Qi Shen",
     "Hengli Li"
   ],
-  "venue": "arXiv 2026",
+  "venue": "ICLR 2027",
   "topic": "ttr",
   "url": "https://arxiv.org/pdf/2608.02585",
   "figure": "figure.webp",
